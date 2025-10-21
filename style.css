@@ -1,0 +1,22 @@
+body{
+    background-color: rgb(242, 255, 0);
+}
+
+img{
+    width: 100%;
+    /* width: 200px !important; */
+    height: 200px;
+}
+.row h1{
+    padding: 1rem;
+    border-radius: 0.5rem;
+    background-color: #000;
+    color: #fff;
+}
+
+h5.one,h5.two{
+    color: green;
+}
+.o,.t{
+    color: blue;
+}
